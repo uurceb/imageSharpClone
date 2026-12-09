@@ -1,5 +1,12 @@
 # InterRaster
 
+> [!IMPORTANT]
+> 🚚 **Bu proje taşındı → [github.com/uurceb/InterRaster](https://github.com/uurceb/InterRaster)**
+> Yeni geliştirmeler, sürümler ve NuGet paketi (`InterRaster`) orada. Bu repo artık güncellenmiyor.
+>
+> 🚚 **This project has moved → [github.com/uurceb/InterRaster](https://github.com/uurceb/InterRaster)**
+> New development, releases and the `InterRaster` NuGet package live there. This repository is no longer updated.
+
 [SixLabors.ImageSharp](https://github.com/SixLabors/ImageSharp)'in API tasarımı incelenerek **sıfırdan** yazılmış,
 **bağımlılıksız** (yalnızca BCL; **.NET 8** ve **.NET 10** hedefler) bir .NET görüntü işleme kütüphanesi.
 
